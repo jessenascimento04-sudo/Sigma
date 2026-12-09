@@ -1,0 +1,15 @@
+name = "sigma-ia"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Endereços do site do SIGMA que podem usar este servidor, separados por vírgula.
+# Exemplo: "https://seu-usuario.github.io"  (use "*" só para testes)
+ORIGENS_PERMITIDAS = "https://seu-usuario.github.io"
+# Modelo do Claude e nível de esforço (low é suficiente para um chat de ajuda)
+MODELO = "claude-opus-5-5"
+ESFORCO = "low"
+
+# A chave da API NÃO fica aqui. Cadastre com:
+#   npx wrangler secret put ANTHROPIC_API_KEY
